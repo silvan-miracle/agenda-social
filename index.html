@@ -1793,7 +1793,7 @@ montarProblemas({pre:"sp",grid:"grid-soc-problemas",P:DATA.soc_problemas,PF:DATA
   grid.appendChild(card);
   const COLOR={...PARTY_COLORS,"Se Acabó la Fiesta":"#6D4C41","Otros partidos":"#C9C5B8","En blanco":"#B8B2A0","Voto nulo":"#8C8676",
     "Ninguno / no votaría":"#1A1A1A","N.S.":"#7C8C8A","N.C.":"#A9B4B2"};
-  const DEF=["PSOE","PP","VOX","Ciudadanos","Sumar","Frente Amplio","Podemos"], MAX=8;
+  const DEF=["PSOE","PP","VOX","Frente Amplio"], MAX=8;
   const nf=(v,d=1)=>v==null?"–":v.toLocaleString("es-ES",{minimumFractionDigits:d,maximumFractionDigits:d});
   const last=VP.fechas.length-1; let i=last; // por defecto, el último barómetro
   let v=VP.vars[0].id, sel=[...DEF];
